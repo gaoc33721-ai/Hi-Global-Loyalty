@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --rv-primary-color: #009b8e;
+}
+
+body {
+  background-color: #f7f8fa;
+}
